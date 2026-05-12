@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "861872873626",
+    "project_id": "plated-life-490606-i4",
+    "storage_bucket": "plated-life-490606-i4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:861872873626:android:333d429d05e5dcb769ff23",
+        "android_client_info": {
+          "package_name": "com.example.santepriceindex"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBxDH1v86ddLgviPZa0isIfQAJ8T_s90FM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
